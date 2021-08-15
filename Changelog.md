@@ -1,3 +1,16 @@
+## 0.8.7 (16 Aug 2021)
+* Added new video modes. Huge thanks to @PickledDog for implementing these
+ * FDOOMPCP.EXE => FastDoom for Plantronics ColorPlus cards. 320x200 and 16 colors!
+ * FDOOMCVB.EXE => FastDoom CGA composite mode. 160x200 and 16 colors!
+* New command line parameter that allows disabling the defered demos (-disabledemo)
+
+## 0.8.6 (4 Aug 2021)
+* Added new video modes (for LGR's vertical monitor). Both support page flipping.
+ * FDOOMV.EXE  => FastDoom Planar 320x350 vertical mode. The base 320x200 image is stretched to 320x350 (wrong aspect ratio)
+ * FDOOMV2.EXE => FastDoom Planar 320x350 vertical mode. The base 320x200 image is centered in the screen, leaving black borders
+ * FDOOMT52.EXE => FastDoom Text Mode 80x100 (80x50 double height)
+* Optimizations for text modes
+
 ## 0.8.5 (20 Jul 2021)
 * Added new video modes
     * FDOOMT1.EXE  => FastDoom 40x25 16 colors text mode
