@@ -3,7 +3,6 @@
 | FDOOM.EXE | VGA | 80x200 (Potato) / 160x200 (Low) / 320x200 (High) | 320x200 | 256 colors | |
 | FDOOM13H.EXE | MCGA / VGA | 320x200 | 320x200 | 256 colors | |
 | FDOOMVBR.EXE | SVGA | 320x200 | 320x200 | 256 colors | Requires VESA 2.0 support. Works great with UniVBE |
-| FDOOMVBP.EXE | SVGA | 320x200 | 320x200 | 256 colors | Requires VESA 2.0 support and Protected Mode extension support. UniVBE crashes with this one |
 | FDOOMVBD.EXE | SVGA | 320x200 | 320x200 | 256 colors | Requires VESA 2.0 support and LFB support. |
 | FDOOMCGA.EXE | CGA / EGA / VGA | 320x200 | 320x200 | 4 colors (palette 0, low intensity) | |
 | FDOOMEGA.EXE | EGA / VGA | 320x200 | 320x200 | 16 colors | |
@@ -14,7 +13,6 @@
 | FDOOMT52.EXE | VGA | 80x100 | 80x50 | 16 colors | Effective double vertical resolution using half height characters |
 | FDOOMT1.EXE | CGA / EGA / VGA | 40x25 | 40x25 | 16 colors | |
 | FDOOMT12.EXE | CGA / EGA / VGA | 40x50 | 40x25 | 16 colors | Effective double vertical resolution using half height characters |
-| FDOOMV.EXE | VGA | 320x200 | 320x350 | 256 colors | Vertical stretched mode |
 | FDOOMV2.EXE | VGA | 320x200 | 320x350 | 256 colors | Vertical mode, image centered |
 | FDOOME.EXE | EGA / VGA | 320x200 | 640x200 | 16 colors | Ordered dithering 2x2 |
 | FDOOMHGC.EXE | Hercules | 320x200 | 640x400 | monochrome | Ordered dithering 2x2 |
