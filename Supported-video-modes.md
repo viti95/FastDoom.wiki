@@ -7,8 +7,14 @@
 | FDOOMCGA.EXE | CGA / EGA / VGA | 320x200 | 320x200 | 4 colors (palette 0, low intensity) | |
 | FDOOMEGA.EXE | EGA / VGA | 320x200 | 320x200 | 16 colors | |
 | FDOOMC16.EXE | CGA | 320x200 | 80x100 | 16 colors | Effective double horizontal resolution using half width characters |
+| FDOOME16.EXE | EGA | 320x200 | 80x100 | 16 colors | Effective double horizontal resolution using half width characters |
 | FDOOMV16.EXE | VGA | 320x200 | 80x200 | 16 colors | Effective double horizontal resolution using half width characters |
+| FDOOMC36.EXE | CGA | 320x200 | 80x100 | 16 colors | 122 effective colors using 50% characters |
+| FDOOME36.EXE | EGA | 320x200 | 80x100 | 16 colors | 122 effective colors using 50% characters |
+| FDOOMV36.EXE | VGA | 320x200 | 80x200 | 16 colors | 122 effective colors using 50% characters |
 | FDOOMT25.EXE | CGA / EGA / VGA | 80x50 | 80x25 | 16 colors | Effective double vertical resolution using half height characters |
+| FDOOMT43.EXE | EGA | 80x43 | 80x43 | 16 colors | |
+| FDOOMT86.EXE | EGA | 80x86 | 80x43 | 16 colors | Effective double vertical resolution using half height characters |
 | FDOOMT50.EXE | VGA | 80x50 | 80x50 | 16 colors | |
 | FDOOMT52.EXE | VGA | 80x100 | 80x50 | 16 colors | Effective double vertical resolution using half height characters |
 | FDOOMT1.EXE | CGA / EGA / VGA | 40x25 | 40x25 | 16 colors | |
@@ -20,3 +26,4 @@
 | FDOOMCVB.EXE | CGA (IBM) | 320x200 | 160x200 | 16 colors | Use video composite |
 | FDOOMPCP.EXE | Plantronics ColorPlus | 320x200 | 320x200 | 16 colors | |
 | FDOOMATI.EXE | ATI Small Wonder | 320x200 | 640x200 | 16 colors | Ordered dithering 2x2 |
+| FDOOMMDA.EXE | MDA | 80x25 | 80x25 | Monochrome | |
