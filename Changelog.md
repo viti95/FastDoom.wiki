@@ -1,3 +1,16 @@
+## 0.8.16 (21 Aug 2022)
+* Added Creative Music System / Game Blaster PCM support (4-bit stereo DAC)
+* Added PC Speaker PWM support (now working properly, CPU intensive)
+* Disney Sound Source / COVOX parallel port now is selectable (FDSetup)
+* Remove -LPTx command line parameters as they are now not needed
+* Fixed flickering in MDA video mode.
+
+## 0.8.15 (06 Jul 2022)
+* Added Adlib PCM support (yeah that OPL2 can do that)
+* Optimizations in sound code
+* "Better" quality PC Speaker (1-bit)
+* Fixed Hercules automap on modes Y and VBD
+
 ## 0.8.14 (16 Jun 2022)
 * Performance uplift, avoid AGI stalls on column and visplane rendering code (486). Also small optimizations in sound code.
 * Dual screen support. Now it's possible to use an Hercules card/monitor to render the automap. Use the command line parameter '-hercmap'.
