@@ -26,4 +26,5 @@
 | FDOOMCVB.EXE | CGA (IBM) | 320x200 | 160x200 | 16 colors | No | Use video composite |
 | FDOOMPCP.EXE | Plantronics ColorPlus | 320x200 | 320x200 | 16 colors | No | |
 | FDOOMATI.EXE | ATI Small Wonder | 320x200 | 640x200 | 16 colors | No | Ordered dithering 2x2 |
-| FDOOMMDA.EXE | MDA | 80x25 | 80x25 | Monochrome | Yes |  |
+| FDOOMMDA.EXE | MDA | 80x25 | 80x25 | Monochrome | No |  |
+| FDOOME80.EXE | EGA / VGA | 80x200 | 640x200 | 16 colors | No |  |
