@@ -32,3 +32,4 @@
 | FDOOME14.EXE | EGA / VGA | 320x200 | 640x200 | 16 colors | No | Uses Write Mode 1 and a VRAM LUT with all possible combinations | Yes |
 | FDOOMCAH.EXE | CGA | 320x100 | 640x200 | 16 colors | No | Text mode based on ANSI from Hell (Area5150) | No |
 | FDOOM512.EXE | CGA | 80x100 | 80x100 | 256 colors | No | Uses composite output from IBM CGA cards | No |
+| FDOOM400.EXE | Sigma Color 400 | 320x200 | 320x200 | 16 colors | No |  | No |
