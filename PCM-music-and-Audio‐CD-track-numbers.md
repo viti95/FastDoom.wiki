@@ -16,8 +16,7 @@
 1. mus_e2m6
 1. mus_e2m7, mus_e3m7
 1. mus_e2m8
-1. mus_e2m9
-1. mus_e3m1
+1. mus_e2m9, mus_e3m1
 1. mus_e3m2
 1. mus_e3m3
 1. mus_e3m8
