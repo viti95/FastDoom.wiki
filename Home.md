@@ -1,5 +1,7 @@
 Welcome to the FastDoom wiki!
 
+[Build instructions](https://github.com/viti95/FastDoom/wiki/Build-instructions)
+
 [Changelog](https://github.com/viti95/fastdoom/wiki/changelog)
 
 [Minimum requirements](https://github.com/viti95/FastDoom/wiki/Minimum-requirements)
