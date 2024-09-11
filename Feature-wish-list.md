@@ -3,6 +3,8 @@
 - [ ] Roland MT-32 support
 - [ ] Windows Sound System (WSS) support
 - [ ] Dynamic code loading (modules, DLLs, ...?)
-- [ ] Better compiler support (DJGPP)
+- [ ] Better compiler support (DJGPP, debugging)
 - [ ] Code cleanup
 - [ ] Hercules InColor dual screen automap support
+- [ ] Support other CPU architectures / machines / OSes
+- [ ] Support more video cards (IBM XGA, TIGA, ...)
