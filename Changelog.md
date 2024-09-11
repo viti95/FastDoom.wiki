@@ -1,11 +1,14 @@
-## 0.9.9g (xx yyy zzzz)
+## 1.0.0 (11 Sep 2024)
 * Optimized rendering of non-scaled graphics (skybox and player sprite, only on 320x200 modes and screensize >= 10)
 * Added player sprite rendering display option (player weapon)
 * Fix issue #203. Now savegames are different for each IWAD
 * Fix issue on command line parameter "-iwad"
-* Faster update rate for the onscreen FPS counter (thanks for the idea @tigrouind)
+* Faster update rate for the onscreen FPS counter (@tigrouind)
 * Reduced memory usage
 * Fixed map names for FreeDoom (now map names are stored in the folder "LEVELS")
+* New uncapped framerate mode, for fast 486/Pentium machines (@dougvj)
+* Fixed VSync code (@dougvj)
+* Fixed FDBENCH.EXE utility
 
 ## 0.9.9f (27 Jul 2024)
 * Dreamblaster S2P support (MIDI through LPT)
