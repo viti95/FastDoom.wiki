@@ -4,6 +4,8 @@ Welcome to the FastDoom wiki!
 
 [Changelog](https://github.com/viti95/fastdoom/wiki/changelog)
 
+[Feature wish list](https://github.com/viti95/FastDoom/wiki/Feature-wish-list)
+
 [Minimum requirements](https://github.com/viti95/FastDoom/wiki/Minimum-requirements)
 
 [PCM music format](https://github.com/viti95/FastDoom/wiki/PCM-music-format)
