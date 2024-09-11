@@ -1,0 +1,8 @@
+- [ ] Gravis UltraSound sound hardware mixing acceleration (Apogee Sound System supported this on early versions of the library)
+- [ ] Sound Blaster AWE32 sound hardware acceleration (use the EMU8000 + custom soundfont to accelerate sound playback)
+- [ ] Roland MT-32 support
+- [ ] Windows Sound System (WSS) support
+- [ ] Dynamic code loading (modules, DLLs, ...?)
+- [ ] Better compiler support (DJGPP)
+- [ ] Code cleanup
+- [ ] Hercules InColor dual screen automap support
