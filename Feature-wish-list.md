@@ -9,3 +9,4 @@
 - [ ] Support other CPU architectures / machines / OSes
 - [ ] Support more video cards (IBM XGA, TIGA, ...)
 - [ ] Optimize sound caching (do not clean all sounds after level ending)
+- [ ] Reduce memory usage
