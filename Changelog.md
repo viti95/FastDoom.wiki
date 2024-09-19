@@ -1,3 +1,10 @@
+## 1.0.2 (19 Sep 2024)
+* Better sound caching
+* Improved management of low memory scenarios
+
+## 1.0.1 (13 Sep 2024)
+* Fixed frameskipping in 35 fps mode not working properly
+
 ## 1.0.0 (11 Sep 2024)
 * Optimized rendering of non-scaled graphics (skybox and player sprite, only on 320x200 modes and screensize >= 10)
 * Added player sprite rendering display option (player weapon)
