@@ -7,7 +7,6 @@
 - [ ] Code cleanup
 - [ ] Hercules InColor dual screen automap support
 - [ ] Support other CPU architectures / machines / OSes
-- [ ] Cleanup code
 - [ ] Support more video cards (IBM XGA, TIGA, ...)
 - [x] Optimize sound caching (do not clean all sounds after level ending)
 - [ ] Reduce memory usage
