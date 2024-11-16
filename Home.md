@@ -12,6 +12,8 @@ Welcome to the FastDoom wiki!
 
 [PCM music / Audio-CD tracks](https://github.com/viti95/FastDoom/wiki/PCM-music-and-Audio%E2%80%90CD-track-numbers)
 
+[PCM music packs](https://github.com/viti95/FastDoom/wiki/PCM-music-packs)
+
 [Supported video modes](https://github.com/viti95/FastDoom/wiki/Supported-video-modes)
 
 [Supported WADs](https://github.com/viti95/FastDoom/wiki/Supported-WADs)
