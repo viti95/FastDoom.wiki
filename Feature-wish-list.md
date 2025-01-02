@@ -3,6 +3,7 @@
 - [x] Roland MT-32 support
 - [ ] Windows Sound System (WSS) support
 - [ ] Adlib GOLD support
+- [ ] Yamaha FB-01 / IBM Music Feature Card support
 - [ ] Streaming PCM music playback
 - [ ] Dynamic code loading (modules, DLLs, ...?)
 - [ ] Better compiler support (DJGPP, debugging)
