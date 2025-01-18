@@ -14,3 +14,4 @@
 - [x] Optimize sound caching (do not clean all sounds after level ending)
 - [ ] Reduce memory usage
 - [ ] Remove mus2mid conversion, implement native MUS support in the Apogee Sound System
+- [ ] IBM MDA rev 0 color support
