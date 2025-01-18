@@ -3,7 +3,7 @@
 * Updated fdenv.sh script, it's now possible to build FastDoom on ARM64 CPUs. Tested on my trusty old Raspberry Pi 3B. Also a bit faster builds on x86_64 CPUs.
 
 ## 1.0.8 (11 Jan 2025)
-* Fixed Pro Audio Spectrum 16 sound playback
+* Fixed Pro Audio Spectrum 16 sound playback (thanks @fabiensanglard !!)
 
 ## 1.0.7 (31 Dic 2024)
 * Yamaha MU80 support
