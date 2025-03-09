@@ -5,6 +5,7 @@
 - [ ] Adlib GOLD support
 - [ ] Yamaha FB-01 / IBM Music Feature Card support
 - [ ] Streaming PCM music playback
+- [ ] Reduce executable size
 - [ ] Dynamic code loading (modules, DLLs, ...?)
 - [ ] Better compiler support (DJGPP, debugging)
 - [ ] Code cleanup
