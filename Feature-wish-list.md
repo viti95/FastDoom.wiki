@@ -16,3 +16,4 @@
 - [ ] Reduce memory usage
 - [ ] Remove mus2mid conversion, implement native MUS support in the Apogee Sound System
 - [ ] IBM MDA rev 0 color support
+- [ ] Add disk swap feature for very low RAM devices
