@@ -1,3 +1,17 @@
+## 1.1.5 (19 Aug 2025)
+* Added VESA support for 1600x1200 resolution
+* Added Docker build support (@jsmolina)  
+* Added support for building the project with DOSBox or dosemu2 as an alternative to DOSBox-X (@jsmolina)
+* Fixed the build script; it now verifies that executables are correctly built (@danielboston38)
+* Added XT keyboard support, via command line parameter "-xt" (@FrenkelS)
+* Added IBM MDA Color support (works only on rev 0 cards)
+
+## 1.1.4 (02 May 2025)
+* Slightly smaller executables  
+* Unified all text files into a single one (this reduces wasted disk space on volumes with large cluster sizes)
+* Faster reading of literal strings from external text files
+* More available zone memory
+
 ## 1.1.3 (10 Apr 2025)
 * Smaller executables (~16Kb)
 * Fixed EV_BuildStairs function (thanks @decino)
