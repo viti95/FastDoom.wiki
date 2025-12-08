@@ -17,4 +17,5 @@
 - [ ] Remove mus2mid conversion, implement native MUS support in the Apogee Sound System
 - [x] IBM MDA rev 0 color support
 - [ ] Add disk swap feature for very low RAM devices
-- [ ] Add MMX / SSE2 support
+- [x] Add MMX support
+- [ ] Add SSE2 support
