@@ -1,3 +1,8 @@
+## 1.3.0 (01 Jul 2026)
+* Improved frame interpolation in uncapped framerate modes for smoother rendering #237 #251
+* Fixed frame skipping in uncapped framerate modes when FPS drops below 35 #237 #251
+* Added integer scaling support (up to 5×) for backbuffered VESA modes, enabling any VESA resolution in FastDoom
+
 ## 1.2.2 (20 May 2026)
 * Fixed use-after-free bug in P_RunThinkers
 
