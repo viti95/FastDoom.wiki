@@ -1,9 +1,9 @@
 - [ ] Gravis UltraSound sound hardware mixing acceleration (Apogee Sound System supported this on early versions of the library)
 - [ ] Sound Blaster AWE32 sound hardware acceleration (use the EMU8000 + custom soundfont to accelerate sound playback)
 - [x] Roland MT-32 support
-- [ ] Windows Sound System (WSS) support
+- [x] Windows Sound System (WSS) support
 - [ ] Adlib GOLD support
-- [ ] Yamaha FB-01 / IBM Music Feature Card support
+- [x] Yamaha FB-01 / IBM Music Feature Card support
 - [ ] Streaming PCM music playback
 - [ ] Reduce executable size
 - [ ] Dynamic code loading (modules, DLLs, ...?)
