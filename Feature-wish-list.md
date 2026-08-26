@@ -21,3 +21,4 @@
 - [ ] Add disk swap feature for very low RAM devices
 - [x] Add MMX support
 - [ ] Add SSE2 support
+- [ ] Replace gf1_osf.lib and pawe32.lib with native C code
