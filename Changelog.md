@@ -1,4 +1,6 @@
 ## 1.4.0 (?? ??? ????)
+* Mouse buttons can now be bound to different actions: each of the 3 buttons can be set to Fire, Move Forward, Move Backward, Strafe, Use, Speed, Previous Weapon, Next Weapon or None #236
+* Fixed mouse X axis sign bug (left mouse strafe now work properly)
 * New command line parameter -gamemode to select the game mode ("shareware", "registered", "commercial" or "retail")
 * New command line parameter -gamemission to select the game mission ("doom", "doom2", "tnt" or "plutonia")
 * Command line parameter -complevel now validates its value (only 2, 3 or 4 are valid)
@@ -15,6 +17,7 @@
 * Fixed "Loading IWAD from sub-directory causes major errors" #279
 * FDSetup has been upgraded to version 2.0 and can now be built using 100% open source tools. We have removed the dependencies on Laughing Dog for screen creation and Borland 4.x for compilation. Additionally, we developed PUPED, a new web based tool for easily creating PUP screens directly in your browser. Huge thanks to @jsmolina for porting the project to OpenWatcom, which helped us reduce the executable size by 20% in the process
 * FDBENCH has been converted from a Basic program to C
+* New FDSTART text mode launcher: pick any FastDoom executable, FDSETUP or FDBENCH from an on-screen menu (based on the #78 idea)
 * Now all projects (FASTDOOM, FDSETUP and FDBENCH) can be built using build.sh script
 
 ## 1.3.0 (01 Jul 2026)
