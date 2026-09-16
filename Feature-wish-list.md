@@ -12,6 +12,9 @@
 - [ ] Hercules InColor dual screen automap support
 - [ ] Support other CPU architectures / machines / OSes
 - [ ] Support more video cards (IBM XGA, TIGA, ...)
+- [x] Support IBM PGC
+- [ ] Support IBM 8514/A
+- [ ] Support IBM XGA
 - [ ] Support Yamaha V6355D 16 color modes
 - [ ] Add transposed rendering like in Rum and Raisin Doom, and do screen rotation via GPU (maybe via blitter or something like that?)
 - [x] Optimize sound caching (do not clean all sounds after level ending)
